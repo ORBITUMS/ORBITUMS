@@ -16,37 +16,25 @@ Ever since I was little, I’ve been drawn to serious academic subjects, chess, 
   <a href="https://t.me/xd450"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=39FF14" /></a>
 </p>
 
-<h2 align="center">Сore skills</h2>
+<h2 align="center">Core skills</h2>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:39FF14&height=3&section=header" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,py,java,kotlin,rust,js,lua,ts&theme=dark&perline=8" alt="core skills" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,vscode,git,bash,linux&theme=dark&perline=6" alt="core skills" />
 </p>
 
-
-- <b>languages</b>: Go • Python • Java • Kotlin • Rust • JavaScript • Lua • TypeScript
-<!--
-- **ml & systems**: PyTorch • ONNX • CUDA • pybind11 • MLX • Continuous Batching • Autograd
-- **backend**: FastAPI • Node.js • Express • REST APIs • RPC
-- **databases**: SQLite • PostgreSQL • Redis
-- **tools & hardware**: Arduino / ESP32 • Git • Docker • Linux • Apple Silicon / Metal • Vite • Electron
--->
-
-
-<h2 align="center">tools & hardware</h2>
+<h2 align="center">All skills & tools & hardware</h2>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:39FF14&height=3&section=header" />
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,py,cpp,java,kotlin,rust,js,ts,lua,html,css,bash,react,spring,godot,androidstudio,vscode,git,linux,docker&theme=dark&perline=10" alt="all skills, tools & hardware" />
+</p>
 
+- <b>languages</b>: Go • Python • C++ • Java • Kotlin • Rust • JavaScript • TypeScript • Lua • HTML • CSS • Bash • Assembly (x64)
+- <b>frameworks & engines</b>: React • Spring Boot • Godot
+- <b>tools & environment</b>: Android Studio • VS Code • Git • Linux • Docker
 
-![Data Science](https://img.shields.io/badge/Data_Science-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)
-
-<h2 align="center">🌙 Who I Am</h2>
+<h2 align="center">Who I Am</h2>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:39FF14&height=3&section=header" />
 
 - 🔭 **Currently working on:** The team and SaaSs
@@ -59,7 +47,7 @@ Ever since I was little, I’ve been drawn to serious academic subjects, chess, 
   <img src="https://raw.githubusercontent.com/orbitums/orbitums/output/snake-dark.svg#gh-dark-mode-only" />
 </p>
 
-<h2 align="center">⚡ activity</h2>
+<h2 align="center">activity</h2>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:39FF14&height=3&section=header" />
 
 <p align="center">
