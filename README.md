@@ -3,7 +3,12 @@
 Software Engineering Student · Systems, Backend & Product Development  
 Minsk State College of Digital Technologies
 
-[Website](https://orbitums.github.io) · [Telegram](https://t.me/xd450) · [Email](mailto:orbitumgg@gmail.com)
+<p>
+  <a href="https://orbitums.github.io"><img src="https://img.shields.io/badge/Website-000000?style=flat-square&logo=firefox&logoColor=FFFFFF" /></a>
+  <a href="mailto:orbitumgg@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=FFFFFF" /></a>
+  <a href="mailto:xd450@keemail.com"><img src="https://img.shields.io/badge/Keemail-000000?style=flat-square&logo=maildotru&logoColor=FFFFFF" /></a>
+  <a href="https://t.me/xd450"><img src="https://img.shields.io/badge/Telegram-000000?style=flat-square&logo=telegram&logoColor=FFFFFF" /></a>
+</p>
 
 ---
 
@@ -32,4 +37,5 @@ Focused on building reliable software systems, SaaS products, and low-level tool
 
 ---
 
+*Additional background and project documentation are available at [orbitums.github.io](https://orbitums.github.io).*  
 *Open to technical discussions, collaborations, and chess matches.*
